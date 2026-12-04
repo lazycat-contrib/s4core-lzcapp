@@ -37,8 +37,8 @@ application:
             autoSubmit: false
 services:
   s4core:
-    # upstream: s4core/s4core:ce-v1.4.0-free-space-warn
-    image: docker.1ms.run/s4core/s4core:ce-v1.4.0-free-space-warn
+    # upstream: s4core/s4core:ce-v1.4.1-post-auth-fix
+    image: docker.1ms.run/s4core/s4core:ce-v1.4.1-post-auth-fix
     user: root
     environment:
       - S4_BIND=0.0.0.0:9000
